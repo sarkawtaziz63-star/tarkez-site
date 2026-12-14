@@ -1,0 +1,10 @@
+body { margin: 0 auto; max-width: 760px; padding: 20px; font: 17px/1.7 -apple-system, "Segoe UI", Tahoma, sans-serif; color: #1d2a24; background: #f7f5fc; }
+nav { text-align: center; margin-bottom: 8px; }
+nav a, a { color: #6d28d9; }
+section { background: #fff; border-radius: 14px; padding: 8px 24px 16px; margin: 16px 0; box-shadow: 0 1px 4px rgba(0,0,0,.08); }
+h1 { color: #4c1d95; font-size: 1.5em; }
+h2 { color: #4c1d95; font-size: 1.15em; margin-top: 1.4em; }
+.date { color: #66756d; font-size: .9em; }
+.phone { font-size: 1.4em; font-weight: bold; text-align: center; }
+.apps { text-align: center; }
+.apps a { display: inline-block; margin: 4px; padding: 8px 18px; border-radius: 20px; background: #4c1d95; color: #fff; text-decoration: none; }
